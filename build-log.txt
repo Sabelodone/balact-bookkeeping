@@ -1,0 +1,22 @@
+﻿
+> balact-trading-website@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+npm : Browserslist: browsers data (caniuse-lite) is 10 months old. Please run:
+At line:1 char:1
++ npm run build *>&1 | Out-File -FilePath build-log.txt -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Browserslist: b...ld. Please run::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: browsers data (caniuse-lite) is 10 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Failed to compile.
+
+Attempted import error: 'use' is not exported from 'react' (imported as 'React5').
+
+
